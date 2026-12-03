@@ -2,6 +2,6 @@
 
 
 def login(username, password):
-    if username == "admin" and password == "secret":
+    if username == "admin" and password == "secret123":
         return "Login successful"
     return "Access denied"
